@@ -1,0 +1,9 @@
+# API Client Directory
+
+This directory contains API client functions for communicating with the Laravel backend.
+
+## Planned Files
+
+- `client.ts` - Base HTTP client configuration
+- `endpoints.ts` - Endpoint API functions
+- `requests.ts` - Request API functions

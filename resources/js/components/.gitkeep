@@ -1,0 +1,10 @@
+# Vue.js Components Directory
+
+This directory contains Vue.js 3 components for the Webhook Tester application.
+
+## Structure
+
+- `layout/` - Layout components (AppLayout, Header, Sidebar)
+- `endpoints/` - Endpoint management components
+- `requests/` - Request list and detail components
+- `ui/` - Reusable UI components (buttons, badges, etc.)

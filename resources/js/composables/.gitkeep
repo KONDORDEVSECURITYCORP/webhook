@@ -1,0 +1,10 @@
+# Vue.js Composables Directory
+
+This directory contains Vue.js 3 composables (composition API hooks) for the Webhook Tester application.
+
+## Planned Composables
+
+- `useEndpoints.ts` - Endpoint management state and actions
+- `useRequests.ts` - Request list state and filtering
+- `useWebSocket.ts` - WebSocket connection management
+- `useTheme.ts` - Theme toggle and persistence
